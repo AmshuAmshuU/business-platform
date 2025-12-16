@@ -1,0 +1,23 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+
+# Python / FastAPI
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
